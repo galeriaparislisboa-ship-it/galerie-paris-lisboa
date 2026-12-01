@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:26:47.294643+00:00",
+  "updated_at": "2026-12-01T10:34:07.866919+00:00",
   "news": [
     {
       "title": "Mercado CCB",
@@ -14,6 +14,13 @@
       "venue": "CCB",
       "date": "2026-12-01",
       "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-01/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-02",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-02/"
     },
     {
       "title": "Francisca Carvalho",

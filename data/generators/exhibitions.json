@@ -1,29 +1,34 @@
 {
-  "updated_at": "2026-11-30T09:22:39.245541+00:00",
+  "updated_at": "2026-12-01T10:28:43.077262+00:00",
   "sources_checked": 125,
-  "newly_discovered": 1,
+  "newly_discovered": 4,
   "errors": [
     "MUDE: 403 Client Error: Forbidden for url: https://mude.pt/",
     "Museu Nacional de Arte Antiga: HTTPSConnectionPool(host='www.museudearteantiga.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFIC",
+    "Museu Nacional de Arte Contemporânea: HTTPSConnectionPool(host='mnac-mc.pt', port=443): Read timed out. (read timeout=7)",
+    "Museu da Água: HTTPSConnectionPool(host='www.epal.pt', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.epal.pt', port=443)",
+    "Museu do Chiado: HTTPSConnectionPool(host='mnac-mc.pt', port=443): Read timed out. (read timeout=7)",
     "Museu Nacional do Traje: HTTPSConnectionPool(host='www.museudotraje.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_R",
     "Museu de Arte Popular: 403 Client Error: Forbidden for url: https://www.patrimoniocultural.gov.pt/",
     "Museu Nacional do Teatro e da Dança: HTTPSConnectionPool(host='www.museudoteatroedanca.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_",
+    "Museu da Carris: HTTPSConnectionPool(host='museu.carris.pt', port=443): Read timed out. (read timeout=7)",
     "Galeria 111: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "Galeria Foco: HTTPSConnectionPool(host='www.focogallery.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.focogaller",
     "Trienal de Arquitectura de Lisboa: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
     "Lisbon Architecture Triennale: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
+    "Museu da Misericórdia do Porto: 500 Server Error: Internal Server Error for url: https://mmipo.pt/",
     "Espaço Mira: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
     "MIRA FORUM: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
     "Museu de Viseu / Grão Vasco: HTTPSConnectionPool(host='www.museugraovasco.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE",
-    "Museu Nacional Machado de Castro: HTTPSConnectionPool(host='www.museumachadocastro.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_W",
     "Centro de Artes Visuais: HTTPSConnectionPool(host='www.centrodeartesvisuais.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ce",
     "Convento São Francisco: HTTPSConnectionPool(host='www.conventosaofrancisco.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.co",
+    "Museu Nacional Machado de Castro: HTTPSConnectionPool(host='www.museumachadocastro.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_W",
     "Museu da Ciência da Universidade de Coimbra: HTTPSConnectionPool(host='www.museudaciencia.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICAT",
     "Museu José Malhoa: HTTPSConnectionPool(host='www.museujosemalhoa.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mus",
     "Museu da Cerâmica: HTTPSConnectionPool(host='www.museudaceramica.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mus",
     "Museu de Santarém: HTTPSConnectionPool(host='www.cm-santarem.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cm-santarem",
-    "Museu de Oeiras: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-    "Centro de Arte Manuel de Brito: 513 Server Error:  for url: https://www.oeiras.pt/",
+    "Centro de Arte Manuel de Brito: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "Museu de Oeiras: 513 Server Error:  for url: https://www.oeiras.pt/",
     "Museu de Évora: HTTPSConnectionPool(host='www.museudevora.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.museude",
     "Fundação Eugénio de Almeida: HTTPSConnectionPool(host='www.fundacaoeugeniodealmeida.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: C",
     "Centro de Arte e Cultura FEA: HTTPSConnectionPool(host='www.fundacaoeugeniodealmeida.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: C",
@@ -114,15 +119,6 @@
       "end": "2027-05-02",
       "url": "https://museumaritimo.cm-ilhavo.pt/agenda/eventos-e-atividades/evento/exposicao-visto-bom-para-portugal-memoria-de-uma-viagem",
       "image": "https://museumaritimo.cm-ilhavo.pt/museumaritimo/uploads/event/image/1394/capafacebook.png"
-    },
-    {
-      "title": "DEEPTRUTH",
-      "city": "Lisboa",
-      "category": "Painting",
-      "venue": "Galeria São Mamede, Lisboa - Politécnica",
-      "start": "2026-10-22",
-      "end": "2026-11-30",
-      "url": "https://www.saomamede.com/listagem/exposicoes/deeptruth"
     },
     {
       "title": "Terás visto o mar? Memórias do Tarrafal",
@@ -265,6 +261,16 @@
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
     },
     {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "category": "Architecture",
+      "venue": "Centro Cultural de Belém",
+      "start": "2026-10-24",
+      "end": "2027-02-28",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-02/",
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
+    },
+    {
       "title": "Francisco Tropa  ASSEMBLAGE",
       "city": "Porto",
       "category": "Art",
@@ -335,6 +341,16 @@
       "image": "https://www.saomamede.com/storage/events/668/seo/WnCUViHIDRQqklUg7geGEl47DJusj6rAEMVzJtdQ.jpg"
     },
     {
+      "title": "Coletiva de Natal 2026",
+      "city": "Porto",
+      "category": "Painting",
+      "venue": "Galeria São Mamede Porto",
+      "start": "2026-11-30",
+      "end": "2027-01-26",
+      "url": "https://www.saomamede.com/listagem/exposicoes/coletiva-de-natal-2026-politecnica",
+      "image": "https://www.saomamede.com/storage/events/669/profile/q71eVG1rnGKs2ICnNacCOgDHKOdvW9fOdHTK0apx.jpg"
+    },
+    {
       "title": "Francisca Carvalho",
       "city": "Lisboa",
       "category": "Architecture",
@@ -353,6 +369,26 @@
       "end": "2027-05-09",
       "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-04/",
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/19_NeilBeloufacreditoAgostinoOsio.jpg"
+    },
+    {
+      "title": "Exposição biobibliográfica 'Jorge Reis (1925-2005) – Um Neo-Realista dos anos 60, de Paris'",
+      "city": "Vila Franca de Xira",
+      "category": "Art",
+      "venue": "Museu do Neo-Realismo",
+      "start": "2026-12-05",
+      "end": "2027-03-27",
+      "url": "https://www.museudoneorealismo.pt/agenda/evento/exposicao-biobibliografica-jorge-reis-1925-2005-um-neo-realista-dos-anos-60-de-paris",
+      "image": "https://www.museudoneorealismo.pt/cmvfxira/uploads/event/image/20904/jorgereis_1280x848.jpg"
+    },
+    {
+      "title": "Oitocentismo. Homenagem a Visconti",
+      "city": "Porto",
+      "category": "Art",
+      "venue": "Museu Nacional Soares dos Reis",
+      "start": "2026-12-16",
+      "end": "2027-03-27",
+      "url": "https://museusoaresdosreis.gov.pt/agenda/mostra-mdip-26",
+      "image": "https://api.museusoaresdosreis.pt/uploads/1920x1080_oitocentismo_stypo_low_034b77206d.jpg"
     },
     {
       "title": "Marisol",
