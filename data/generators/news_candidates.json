@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:33:25.236341+00:00",
+  "updated_at": "2026-12-02T10:26:29.163704+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -340,6 +340,15 @@
       "venue": "CCB",
       "date": "2026-12-02",
       "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-02/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-03",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-03/",
       "verified": false,
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
