@@ -1,21 +1,19 @@
 {
-  "updated_at": "2026-12-03T10:34:00.791296+00:00",
+  "updated_at": "2026-12-04T08:58:40.706647+00:00",
   "sources_checked": 125,
   "newly_discovered": 1,
   "errors": [
     "MUDE: 403 Client Error: Forbidden for url: https://mude.pt/",
-    "Gulbenkian: 403 Client Error: Forbidden for url: https://gulbenkian.pt/",
-    "CCB / MAC: HTTPSConnectionPool(host='www.ccb.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ccb.pt', port=443) ",
-    "Museu Coleção Berardo / MAC CCB: HTTPSConnectionPool(host='www.ccb.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ccb.pt', port=443) ",
     "Museu Nacional de Arte Antiga: HTTPSConnectionPool(host='www.museudearteantiga.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFIC",
     "Museu Nacional do Traje: HTTPSConnectionPool(host='www.museudotraje.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_R",
     "Museu de Arte Popular: 403 Client Error: Forbidden for url: https://www.patrimoniocultural.gov.pt/",
     "Museu Nacional do Teatro e da Dança: HTTPSConnectionPool(host='www.museudoteatroedanca.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_",
     "Museu da Água: HTTPSConnectionPool(host='www.epal.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.epal.pt', port=443",
+    "Museu da Carris: HTTPSConnectionPool(host='museu.carris.pt', port=443): Read timed out. (read timeout=7)",
+    "Galeria 111: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "Galeria Foco: HTTPSConnectionPool(host='www.focogallery.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.focogaller",
-    "Lisbon Architecture Triennale: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
     "Trienal de Arquitectura de Lisboa: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
-    "Centro Cultural de Belém: HTTPSConnectionPool(host='www.ccb.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ccb.pt', port=443) ",
+    "Lisbon Architecture Triennale: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
     "Museu da Misericórdia do Porto: HTTPSConnectionPool(host='www.mmipo.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrec",
     "Espaço Mira: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
     "MIRA FORUM: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
@@ -35,8 +33,8 @@
     "Museu Municipal de Tavira: 403 Client Error: Forbidden for url: https://museumunicipaldetavira.cm-tavira.pt/",
     "Museu de Arte Contemporânea da Madeira: HTTPSConnectionPool(host='www.mudas.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mudas.pt', port=4",
     "MUDAS Museu de Arte Contemporânea: HTTPSConnectionPool(host='www.mudas.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mudas.pt', port=4",
-    "Arquipélago Centro de Artes Contemporâneas: 403 Client Error: Forbidden for url: https://arquipelagocentrodeartes.azores.gov.pt/",
     "Museu Carlos Machado: 403 Client Error: Forbidden for url: https://museucarlosmachado.azores.gov.pt/",
+    "Arquipélago Centro de Artes Contemporâneas: 403 Client Error: Forbidden for url: https://arquipelagocentrodeartes.azores.gov.pt/",
     "Museu de Angra do Heroísmo: HTTPSConnectionPool(host='museu-angra.azores.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='museu-an",
     "Museu da Horta: 403 Client Error: Forbidden for url: https://museu-horta.azores.gov.pt/",
     "Museu de Arte Sacra do Funchal: HTTPSConnectionPool(host='www.museuartesacrafunchal.org', port=443): Read timed out. (read timeout=7)"
@@ -281,6 +279,16 @@
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
     },
     {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "category": "Architecture",
+      "venue": "Centro Cultural de Belém",
+      "start": "2026-10-24",
+      "end": "2027-02-28",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-04/",
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
+    },
+    {
       "title": "Francisco Tropa  ASSEMBLAGE",
       "city": "Porto",
       "category": "Art",
@@ -376,9 +384,9 @@
       "category": "Architecture",
       "venue": "Centro Cultural de Belém",
       "start": "2026-12-03",
-      "end": "2027-05-09",
+      "end": "2027-05-23",
       "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-04/",
-      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/16_FranciscaCarvalhodreditoAJS2025-copiar-scaled.jpg"
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/FranciscaCarvalho.KuoroiAlCora3MACCCB2026creditoTiago-Casanova.jpg"
     },
     {
       "title": "Neïl Beloufa",
@@ -386,9 +394,9 @@
       "category": "Architecture",
       "venue": "Centro Cultural de Belém",
       "start": "2026-12-03",
-      "end": "2027-05-09",
+      "end": "2027-05-23",
       "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-04/",
-      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/19_NeilBeloufacreditoAgostinoOsio.jpg"
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/Neil-Beloufa.-Algospeak1_MACCCB2026creditoTiago-Casanova.jpg"
     },
     {
       "title": "Exposição biobibliográfica 'Jorge Reis (1925-2005) – Um Neo-Realista dos anos 60, de Paris'",

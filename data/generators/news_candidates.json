@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:35:30.965942+00:00",
+  "updated_at": "2026-12-04T09:01:53.420840+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -371,6 +371,15 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-03/"
     },
     {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-04",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-04/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "Places in motion",
       "city": "Lisboa",
       "venue": "CAM Gulbenkian",
@@ -668,6 +677,24 @@
       "discovered_from": "https://www.serralves.pt/en/agenda-serralves/"
     },
     {
+      "title": "Sem Palavras. Desenhos de Álvaro Lapa",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-03-13",
+      "official_url": "https://gulbenkian.pt/agenda/sem-palavras-desenhos-de-alvaro-lapa/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/sem-palavras-desenhos-de-alvaro-lapa/"
+    },
+    {
+      "title": "Without Words. Drawings by Álvaro Lapa",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-03-13",
+      "official_url": "https://gulbenkian.pt/cam/en/agenda/without-words-drawings-by-alvaro-lapa/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/cam/en/agenda/without-words-drawings-by-alvaro-lapa/"
+    },
+    {
       "title": "A Coleção Imaginária",
       "city": "Lisboa",
       "venue": "Gulbenkian",
@@ -695,6 +722,15 @@
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
     },
     {
+      "title": "William Kentridge. Not Everywhere but Anywhere",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-04-10",
+      "official_url": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/"
+    },
+    {
       "title": "Anri Sala",
       "city": "Porto",
       "venue": "Serralves",
@@ -702,6 +738,24 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "Ruas Vão Dar a Ruínas",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-05-08",
+      "official_url": "https://gulbenkian.pt/agenda/ruas-vao-dar-a-ruinas/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/ruas-vao-dar-a-ruinas/"
+    },
+    {
+      "title": "Streets Lead to Ruins",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-05-08",
+      "official_url": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/"
     },
     {
       "title": "Laura Palma: Where the Flowers Bloom",
@@ -776,6 +830,24 @@
       "discovered_from": "https://gulbenkian.pt/agenda/xerazade-a-colecao-interminavel-do-cam/"
     },
     {
+      "title": "Moderno Plural",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-06-19",
+      "official_url": "https://gulbenkian.pt/agenda/moderno-plural/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/moderno-plural/"
+    },
+    {
+      "title": "Plural Modern",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-06-19",
+      "official_url": "https://gulbenkian.pt/cam/en/agenda/plural-modern/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/cam/en/agenda/plural-modern/"
+    },
+    {
       "title": "<p>Fernanda Fragateiro. Abrir janelas Ã  pedrada</p>",
       "city": "Porto",
       "venue": "Serralves",
@@ -810,6 +882,60 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/rosana-antoli-an-aria-for-the-mallard/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/rosana-antoli-an-aria-for-the-mallard/"
+    },
+    {
+      "title": "Amadeo Inter Pares",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-09-25",
+      "official_url": "https://gulbenkian.pt/agenda/amadeo-inter-pares/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/amadeo-inter-pares/"
+    },
+    {
+      "title": "Maria Capelo and Pedro Paiva. At the Bottom of the Lake, a Walking Stick in the Moonlight (It Rains)",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-09-25",
+      "official_url": "https://gulbenkian.pt/cam/en/agenda/maria-capelo-e-pedro-paiva-at-the-bottom-of-the-lake-a-walking-stick-in-the-moonlight-it-is-raining/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/cam/en/agenda/maria-capelo-e-pedro-paiva-at-the-bottom-of-the-lake-a-walking-stick-in-the-moonlight-it-is-raining/"
+    },
+    {
+      "title": "Maria Capelo e Pedro Paiva. No fundo do lago uma bengala ao luar (chove)",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-09-25",
+      "official_url": "https://gulbenkian.pt/agenda/maria-capelo-e-pedro-paiva-no-fundo-do-lago-uma-bengala-ao-luar-chove/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/maria-capelo-e-pedro-paiva-no-fundo-do-lago-uma-bengala-ao-luar-chove/"
+    },
+    {
+      "title": "Gabriel Abrantes",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-06",
+      "official_url": "https://gulbenkian.pt/agenda/gabriel-abrantes/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/gabriel-abrantes/"
+    },
+    {
+      "title": "Delcy Morelos",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-20",
+      "official_url": "https://gulbenkian.pt/agenda/delcy-morelos/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/delcy-morelos/"
+    },
+    {
+      "title": "Kazuko Miyamoto",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-20",
+      "official_url": "https://gulbenkian.pt/agenda/kazuko-miyamoto/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/kazuko-miyamoto/"
     },
     {
       "title": "Agenda | MAAT",
