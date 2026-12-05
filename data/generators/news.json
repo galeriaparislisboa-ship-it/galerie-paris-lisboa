@@ -1,26 +1,19 @@
 {
-  "updated_at": "2026-12-04T09:02:34.801714+00:00",
+  "updated_at": "2026-12-05T08:48:17.404559+00:00",
   "news": [
     {
       "title": "Francisca Carvalho",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-04",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-04/"
+      "date": "2026-12-05",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-05/"
     },
     {
       "title": "Neïl Beloufa",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-04",
-      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-04/"
-    },
-    {
-      "title": "Ângela Ferreira",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-04",
-      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-04/"
+      "date": "2026-12-05",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-05/"
     },
     {
       "title": "Places in motion",
@@ -30,18 +23,11 @@
       "url": "https://gulbenkian.pt/cam/en/agenda/places-in-motion/"
     },
     {
-      "title": "Poesia na Galeria com Alice Neto de Sousa",
+      "title": "Ângela Ferreira",
       "city": "Lisboa",
-      "venue": "Gulbenkian",
-      "date": "2026-12-06",
-      "url": "https://gulbenkian.pt/agenda/poesia-na-galeria-com-alice-neto-de-sousa/"
-    },
-    {
-      "title": "Poetry in the Gallery with Alice Neto de Sousa",
-      "city": "Lisboa",
-      "venue": "CAM Gulbenkian",
-      "date": "2026-12-06",
-      "url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+      "venue": "CCB",
+      "date": "2026-12-05",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-05/"
     },
     {
       "title": "Marisol",
@@ -79,6 +65,13 @@
       "url": "https://www.serralves.pt/en/agenda-serralves/"
     },
     {
+      "title": "Poetry in the Gallery with Alice Neto de Sousa",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-01-17",
+      "url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+    },
+    {
       "title": "HIDDEN SYMMETRIES IN GLASS WALLS",
       "city": "Porto",
       "venue": "Serralves",
@@ -91,6 +84,13 @@
       "venue": "Gulbenkian",
       "date": "2027-02-02",
       "url": "https://gulbenkian.pt/agenda/espolio-helena-almeida/"
+    },
+    {
+      "title": "Mercado CCB",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-02-07",
+      "url": "https://www.ccb.pt/evento/mercado-ccb/2027-02-07/"
     },
     {
       "title": "Painting Is Easy. Do It Yourself!",
