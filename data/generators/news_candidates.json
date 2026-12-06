@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:47:25.912691+00:00",
+  "updated_at": "2026-12-06T08:46:57.184117+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -416,6 +416,24 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-06",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-06/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-06",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-06/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
       "title": "Poesia na Galeria com Alice Neto de Sousa",
       "city": "Lisboa",
       "venue": "Gulbenkian",
@@ -432,6 +450,15 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-06",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-06/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
       "title": "Marisol",
