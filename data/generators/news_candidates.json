@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:46:57.184117+00:00",
+  "updated_at": "2026-12-07T09:24:54.812911+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -457,6 +457,33 @@
       "venue": "CCB",
       "date": "2026-12-06",
       "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-06/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-08",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-08/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-08",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-08/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-08",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-08/",
       "verified": false,
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
