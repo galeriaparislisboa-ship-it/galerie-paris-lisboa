@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:48:40.263909+00:00",
+  "updated_at": "2026-12-10T10:03:13.940658+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -488,6 +488,33 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-11/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-11/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-11/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
@@ -596,6 +623,15 @@
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
     },
     {
+      "title": "VASCO ARAÃJO",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-01-27",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
       "title": "<p>MANOEL DE OLIVEIRA</p>",
       "city": "Porto",
       "venue": "Serralves",
@@ -621,6 +657,24 @@
       "official_url": "https://www.serralves.pt/en/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "Francis KÃ©rÃ©",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-02-01",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "«A Leiteira» de Vermeer",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-01",
+      "official_url": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/"
     },
     {
       "title": "Espólio Helena Almeida",
@@ -749,6 +803,15 @@
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/the-democracy-library/"
     },
     {
+      "title": "Bianca Dacosta. Gira Mundo",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-03-01",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
       "title": "<p>Afinidades eletivas: Joan MirÃ³ e a arte contemporÃ¢nea na ColeÃ§Ã£o do Museu de Serralves</p>",
       "city": "Porto",
       "venue": "Serralves",
@@ -821,6 +884,15 @@
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
     },
     {
+      "title": "Rudolf Stingel",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-04-01",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
       "title": "William Kentridge. Not Everywhere but Anywhere",
       "city": "Lisboa",
       "venue": "Gulbenkian",
@@ -828,6 +900,15 @@
       "official_url": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/"
+    },
+    {
+      "title": "Shirin Neshat",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-05-01",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
     },
     {
       "title": "Anri Sala",
@@ -929,6 +1010,15 @@
       "discovered_from": "https://gulbenkian.pt/agenda/xerazade-a-colecao-interminavel-do-cam/"
     },
     {
+      "title": "SERRALVES EM FESTA 2027",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-06-04",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
       "title": "Moderno Plural",
       "city": "Lisboa",
       "venue": "Gulbenkian",
@@ -945,6 +1035,24 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/plural-modern/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/plural-modern/"
+    },
+    {
+      "title": "Serralves Jazz in the Park 2027",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-07-22",
+      "official_url": "https://www.serralves.pt/en/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "Serralves Jazz no Parque 2027",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-07-22",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
     },
     {
       "title": "<p>Fernanda Fragateiro. Abrir janelas Ã  pedrada</p>",

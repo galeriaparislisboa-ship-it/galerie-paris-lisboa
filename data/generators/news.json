@@ -1,12 +1,54 @@
 {
-  "updated_at": "2026-12-09T09:50:17.747141+00:00",
+  "updated_at": "2026-12-10T10:04:00.552508+00:00",
   "news": [
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-11/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-11/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-11",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-11/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-18",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-18/"
+    },
+    {
+      "title": "The best of CAM",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2026-12-18",
+      "url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
+    },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
       "date": "2026-12-30",
       "url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
+    },
+    {
+      "title": "Natsumi Aoyagi. Sanitary Fables",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-01-04",
+      "url": "https://gulbenkian.pt/cam/en/agenda/natsumi-aoyagi-sanitary-fables/"
     },
     {
       "title": "THE CENTURY OF GEHRY",
@@ -16,11 +58,53 @@
       "url": "https://www.serralves.pt/en/agenda-serralves/"
     },
     {
+      "title": "Poetry in the Gallery with Alice Neto de Sousa",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-01-17",
+      "url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+    },
+    {
       "title": "HIDDEN SYMMETRIES IN GLASS WALLS",
       "city": "Porto",
       "venue": "Serralves",
       "date": "2027-01-31",
       "url": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "«A Leiteira» de Vermeer",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-01",
+      "url": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/"
+    },
+    {
+      "title": "Espólio Helena Almeida",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-02",
+      "url": "https://gulbenkian.pt/agenda/espolio-helena-almeida/"
+    },
+    {
+      "title": "Mercado CCB",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-02-07",
+      "url": "https://www.ccb.pt/evento/mercado-ccb/2027-02-07/"
+    },
+    {
+      "title": "Painting Is Easy. Do It Yourself!",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-02-08",
+      "url": "https://gulbenkian.pt/cam/en/agenda/painting-is-easy-do-it-yourself/"
+    },
+    {
+      "title": "Pintar É Fácil. Faça Você Mesmo!",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-08",
+      "url": "https://gulbenkian.pt/agenda/pintar-e-facil-faca-voce-mesmo/"
     },
     {
       "title": "Conversations in Motion: with João Pinharanda and João Norton SJ | MAAT",
@@ -51,6 +135,13 @@
       "url": "https://www.maat.pt/en/event/praga-museum-guided-tour-performance"
     },
     {
+      "title": "A Exposição de um Sonho",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-22",
+      "url": "https://gulbenkian.pt/agenda/exposicao-de-um-sonho/"
+    },
+    {
       "title": "Fringe Embroidery Workshop | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
@@ -79,11 +170,74 @@
       "url": "https://www.maat.pt/en/event/venus-valentino-garavani-through-eyes-joana-vasconcelos"
     },
     {
+      "title": "The Democracy Library",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-02-28",
+      "url": "https://gulbenkian.pt/cam/en/agenda/the-democracy-library/"
+    },
+    {
+      "title": "ArteLab",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-03-07",
+      "url": "https://gulbenkian.pt/agenda/artlab/"
+    },
+    {
       "title": "Elective Affinities: Joan MirÃ³ and Contemporary Art from the Collection of the Museu Serralves",
       "city": "Porto",
       "venue": "Serralves",
       "date": "2027-03-07",
       "url": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "Sem Palavras. Desenhos de Álvaro Lapa",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-03-13",
+      "url": "https://gulbenkian.pt/agenda/sem-palavras-desenhos-de-alvaro-lapa/"
+    },
+    {
+      "title": "Without Words. Drawings by Álvaro Lapa",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-03-13",
+      "url": "https://gulbenkian.pt/cam/en/agenda/without-words-drawings-by-alvaro-lapa/"
+    },
+    {
+      "title": "A Coleção Imaginária",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-03-15",
+      "url": "https://gulbenkian.pt/agenda/a-colecao-imaginaria/"
+    },
+    {
+      "title": "Olhar Lento. 20 minutos com arte",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-03-17",
+      "url": "https://gulbenkian.pt/agenda/olhar-lento-20-minutos-com-arte/"
+    },
+    {
+      "title": "William Kentridge. Not Everywhere but Anywhere",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-04-10",
+      "url": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/"
+    },
+    {
+      "title": "Ruas Vão Dar a Ruínas",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-05-08",
+      "url": "https://gulbenkian.pt/agenda/ruas-vao-dar-a-ruinas/"
+    },
+    {
+      "title": "Streets Lead to Ruins",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-05-08",
+      "url": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/"
     },
     {
       "title": "Agenda | MAAT",
@@ -100,11 +254,95 @@
       "url": "https://www.maat.pt/en/programme/maat-youth-collective-2026-2027"
     },
     {
+      "title": "Scheherazade, the Never-ending Collection of CAM",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-05-31",
+      "url": "https://gulbenkian.pt/cam/en/agenda/scheherazade-the-never-ending-collection-of-cam/"
+    },
+    {
+      "title": "Xerazade, a Coleção Interminável do CAM",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-05-31",
+      "url": "https://gulbenkian.pt/agenda/xerazade-a-colecao-interminavel-do-cam/"
+    },
+    {
+      "title": "Moderno Plural",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-06-19",
+      "url": "https://gulbenkian.pt/agenda/moderno-plural/"
+    },
+    {
+      "title": "Plural Modern",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-06-19",
+      "url": "https://gulbenkian.pt/cam/en/agenda/plural-modern/"
+    },
+    {
+      "title": "Serralves Jazz in the Park 2027",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-07-22",
+      "url": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
       "title": "Fernanda Fragateiro. Opening Windows With Stones",
       "city": "Porto",
       "venue": "Serralves",
       "date": "2027-08-30",
       "url": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "Rosana Antolí. An Aria for the Mallard",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-09-20",
+      "url": "https://gulbenkian.pt/cam/en/agenda/rosana-antoli-an-aria-for-the-mallard/"
+    },
+    {
+      "title": "Amadeo Inter Pares",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-09-25",
+      "url": "https://gulbenkian.pt/agenda/amadeo-inter-pares/"
+    },
+    {
+      "title": "Maria Capelo and Pedro Paiva. At the Bottom of the Lake, a Walking Stick in the Moonlight (It Rains)",
+      "city": "Lisboa",
+      "venue": "CAM Gulbenkian",
+      "date": "2027-09-25",
+      "url": "https://gulbenkian.pt/cam/en/agenda/maria-capelo-e-pedro-paiva-at-the-bottom-of-the-lake-a-walking-stick-in-the-moonlight-it-is-raining/"
+    },
+    {
+      "title": "Maria Capelo e Pedro Paiva. No fundo do lago uma bengala ao luar (chove)",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-09-25",
+      "url": "https://gulbenkian.pt/agenda/maria-capelo-e-pedro-paiva-no-fundo-do-lago-uma-bengala-ao-luar-chove/"
+    },
+    {
+      "title": "Gabriel Abrantes",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-06",
+      "url": "https://gulbenkian.pt/agenda/gabriel-abrantes/"
+    },
+    {
+      "title": "Delcy Morelos",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-20",
+      "url": "https://gulbenkian.pt/agenda/delcy-morelos/"
+    },
+    {
+      "title": "Kazuko Miyamoto",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-11-20",
+      "url": "https://gulbenkian.pt/agenda/kazuko-miyamoto/"
     }
   ]
 }
