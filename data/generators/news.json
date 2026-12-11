@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:04:00.552508+00:00",
+  "updated_at": "2026-12-11T09:47:07.479265+00:00",
   "news": [
     {
       "title": "Francisca Carvalho",
@@ -23,6 +23,13 @@
       "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-11/"
     },
     {
+      "title": "Caminhos da Arte Portuguesa – António Areal e Álvaro Lapa: a subversão dos modelos",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-16",
+      "url": "https://museuartecontemporanea.gov.pt/eventos/caminhos-da-arte-portuguesa-antonio-areal-e-alvaro-lapa-a-subversao-dos-modelos/"
+    },
+    {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
@@ -35,6 +42,13 @@
       "venue": "CAM Gulbenkian",
       "date": "2026-12-18",
       "url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
+    },
+    {
+      "title": "Vontade Própria – Coletivo Casa Amarela",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-19",
+      "url": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
@@ -51,6 +65,13 @@
       "url": "https://gulbenkian.pt/cam/en/agenda/natsumi-aoyagi-sanitary-fables/"
     },
     {
+      "title": "Artes Decorativas? Entre a beleza e a função dos objetos",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-01-05",
+      "url": "https://gulbenkian.pt/agenda/artes-decorativas-entre-a-beleza-e-a-funcao-dos-objetos/"
+    },
+    {
       "title": "THE CENTURY OF GEHRY",
       "city": "Porto",
       "venue": "Serralves",
@@ -63,6 +84,13 @@
       "venue": "CAM Gulbenkian",
       "date": "2027-01-17",
       "url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+    },
+    {
+      "title": "Terás visto o mar? Memórias do Tarrafal",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2027-01-24",
+      "url": "https://museuartecontemporanea.gov.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/"
     },
     {
       "title": "HIDDEN SYMMETRIES IN GLASS WALLS",

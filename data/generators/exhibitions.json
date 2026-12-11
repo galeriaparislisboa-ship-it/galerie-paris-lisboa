@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-10T09:56:23.318302+00:00",
+  "updated_at": "2026-12-11T09:40:52.914224+00:00",
   "sources_checked": 125,
-  "newly_discovered": 3,
+  "newly_discovered": 5,
   "errors": [
     "MUDE: 403 Client Error: Forbidden for url: https://mude.pt/",
     "Museu Nacional de Arte Antiga: HTTPSConnectionPool(host='www.museudearteantiga.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFIC",
-    "Museu da Água: HTTPSConnectionPool(host='www.epal.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.epal.pt', port=443",
+    "Museu da Carris: HTTPSConnectionPool(host='museu.carris.pt', port=443): Read timed out. (read timeout=7)",
     "Museu Nacional do Traje: HTTPSConnectionPool(host='www.museudotraje.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_R",
+    "Museu da Água: HTTPSConnectionPool(host='www.epal.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.epal.pt', port=443",
     "Museu de Arte Popular: 403 Client Error: Forbidden for url: https://www.patrimoniocultural.gov.pt/",
     "Museu Nacional do Teatro e da Dança: HTTPSConnectionPool(host='www.museudoteatroedanca.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_",
     "Galeria 111: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "Galeria Foco: HTTPSConnectionPool(host='www.focogallery.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.focogaller",
-    "Hangar Centro de Investigação Artística: HTTPSConnectionPool(host='hangar.com.pt', port=443): Read timed out. (read timeout=7)",
     "Trienal de Arquitectura de Lisboa: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
     "Lisbon Architecture Triennale: 403 Client Error: Forbidden for url: https://www.trienaldelisboa.com/",
     "Museu da Misericórdia do Porto: HTTPSConnectionPool(host='www.mmipo.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrec",
     "Espaço Mira: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
     "MIRA FORUM: HTTPSConnectionPool(host='www.miraonline.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.miraonline.",
     "Museu de Viseu / Grão Vasco: HTTPSConnectionPool(host='www.museugraovasco.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE",
+    "Museu Nacional Machado de Castro: HTTPSConnectionPool(host='www.museumachadocastro.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_W",
     "Centro de Artes Visuais: HTTPSConnectionPool(host='www.centrodeartesvisuais.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ce",
     "Convento São Francisco: HTTPSConnectionPool(host='www.conventosaofrancisco.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.co",
-    "Museu Nacional Machado de Castro: HTTPSConnectionPool(host='www.museumachadocastro.gov.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_W",
     "Museu da Ciência da Universidade de Coimbra: HTTPSConnectionPool(host='www.museudaciencia.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICAT",
     "Museu José Malhoa: HTTPSConnectionPool(host='www.museujosemalhoa.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mus",
     "Museu da Cerâmica: HTTPSConnectionPool(host='www.museudaceramica.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mus",
+    "MU.SA Museu das Artes de Sintra: HTTPSConnectionPool(host='cm-sintra.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_F",
     "Museu de Santarém: HTTPSConnectionPool(host='www.cm-santarem.pt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cm-santarem",
-    "Museu de Oeiras: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-    "Centro de Arte Manuel de Brito: 513 Server Error:  for url: https://www.oeiras.pt/",
+    "Centro de Arte Manuel de Brito: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
     "Museu de Évora: HTTPSConnectionPool(host='www.museudevora.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.museude",
     "Fundação Eugénio de Almeida: HTTPSConnectionPool(host='www.fundacaoeugeniodealmeida.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: C",
     "Centro de Arte e Cultura FEA: HTTPSConnectionPool(host='www.fundacaoeugeniodealmeida.pt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: C",
-    "Museu de Mértola: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "Museu de Oeiras: HTTPSConnectionPool(host='www.oeiras.pt', port=443): Read timed out. (read timeout=4)",
     "Museu Municipal de Tavira: 403 Client Error: Forbidden for url: https://museumunicipaldetavira.cm-tavira.pt/",
-    "MUDAS Museu de Arte Contemporânea: HTTPSConnectionPool(host='www.mudas.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mudas.pt', port=4",
     "Museu de Arte Contemporânea da Madeira: HTTPSConnectionPool(host='www.mudas.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mudas.pt', port=4",
+    "MUDAS Museu de Arte Contemporânea: HTTPSConnectionPool(host='www.mudas.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.mudas.pt', port=4",
     "Museu Carlos Machado: 403 Client Error: Forbidden for url: https://museucarlosmachado.azores.gov.pt/",
     "Arquipélago Centro de Artes Contemporâneas: 403 Client Error: Forbidden for url: https://arquipelagocentrodeartes.azores.gov.pt/",
     "Museu de Angra do Heroísmo: HTTPSConnectionPool(host='museu-angra.azores.gov.pt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='museu-an",
@@ -103,7 +103,7 @@
       "title": "'Astutas: Uma exposição imersiva sobre as salinas do século XXI”",
       "city": "Aveiro",
       "category": "Art",
-      "venue": "Museu de Aveiro",
+      "venue": "Museu de Santa Joana",
       "start": "2026-10-17",
       "end": "2026-12-11",
       "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/astutas-uma-exposicao-imersiva-sobre-as-salinas-do-seculo-xxi",
@@ -128,6 +128,16 @@
       "end": "2027-01-24",
       "url": "https://mnac-mc.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/",
       "image": "https://mnac-mc.pt/_mnac/wp-content/uploads/2026/10/joao-pina.jpg"
+    },
+    {
+      "title": "Terás visto o mar? Memórias do Tarrafal",
+      "city": "Lisboa",
+      "category": "Art",
+      "venue": "MNAC - Museu Nacional de Arte Contemporânea do Chiado",
+      "start": "2026-10-22",
+      "end": "2027-01-24",
+      "url": "https://museuartecontemporanea.gov.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/",
+      "image": "https://museuartecontemporanea.gov.pt/_mnac/wp-content/uploads/2026/10/joao-pina.jpg"
     },
     {
       "title": "Ângela Ferreira",
@@ -330,6 +340,16 @@
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
     },
     {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "category": "Architecture",
+      "venue": "Centro Cultural de Belém",
+      "start": "2026-10-24",
+      "end": "2027-02-28",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-11/",
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg"
+    },
+    {
       "title": "Francisco Tropa  ASSEMBLAGE",
       "city": "Porto",
       "category": "Art",
@@ -373,7 +393,7 @@
       "title": "Exposição 'Raízes de Mulher – Sementes de Futuro'",
       "city": "Aveiro",
       "category": "Art",
-      "venue": "Museu de Aveiro",
+      "venue": "Museu de Santa Joana",
       "start": "2026-11-17",
       "end": "2026-12-31",
       "url": "https://www.cm-aveiro.pt/visitantes/agenda-aveiro/evento/exposicao-raizes-de-mulher-sementes-de-futuro",
@@ -470,6 +490,16 @@
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/FranciscaCarvalho.KuoroiAlCora3MACCCB2026creditoTiago-Casanova.jpg"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "category": "Architecture",
+      "venue": "Centro Cultural de Belém",
+      "start": "2026-12-03",
+      "end": "2027-05-23",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-11/",
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/FranciscaCarvalho.KuoroiAlCora3MACCCB2026creditoTiago-Casanova.jpg"
+    },
+    {
       "title": "Neïl Beloufa",
       "city": "Lisboa",
       "category": "Architecture",
@@ -520,6 +550,16 @@
       "image": "https://www.ccb.pt/wp-content/uploads/2025/11/Neil-Beloufa.-Algospeak1_MACCCB2026creditoTiago-Casanova.jpg"
     },
     {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "category": "Architecture",
+      "venue": "Centro Cultural de Belém",
+      "start": "2026-12-03",
+      "end": "2027-05-23",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-11/",
+      "image": "https://www.ccb.pt/wp-content/uploads/2025/11/Neil-Beloufa.-Algospeak1_MACCCB2026creditoTiago-Casanova.jpg"
+    },
+    {
       "title": "Exposição biobibliográfica 'Jorge Reis (1925-2005) – Um Neo-Realista dos anos 60, de Paris'",
       "city": "Vila Franca de Xira",
       "category": "Art",
@@ -528,6 +568,16 @@
       "end": "2027-03-27",
       "url": "https://www.museudoneorealismo.pt/agenda/evento/exposicao-biobibliografica-jorge-reis-1925-2005-um-neo-realista-dos-anos-60-de-paris",
       "image": "https://www.museudoneorealismo.pt/cmvfxira/uploads/event/image/20904/jorgereis_1280x848.jpg"
+    },
+    {
+      "title": "Uma Mesa de Natal numa Casa Senhorial",
+      "city": "Braga",
+      "category": "Art",
+      "venue": "Museu dos Biscainhos",
+      "start": "2026-12-12",
+      "end": "2027-01-30",
+      "url": "https://palaciodosbiscainhos.gov.pt/exposicoes/vz2wwdk1w5u8vozkk1i0a9ug",
+      "image": "https://api.palaciodosbiscainhos.pt/uploads/mesa_de_natal_d77bc83483.jpg"
     },
     {
       "title": "Oitocentismo. Homenagem a Visconti",

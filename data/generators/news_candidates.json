@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:03:13.940658+00:00",
+  "updated_at": "2026-12-11T09:45:59.971009+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -515,6 +515,15 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Caminhos da Arte Portuguesa – António Areal e Álvaro Lapa: a subversão dos modelos",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-16",
+      "official_url": "https://museuartecontemporanea.gov.pt/eventos/caminhos-da-arte-portuguesa-antonio-areal-e-alvaro-lapa-a-subversao-dos-modelos/",
+      "verified": false,
+      "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/caminhos-da-arte-portuguesa-antonio-areal-e-alvaro-lapa-a-subversao-dos-modelos/"
+    },
+    {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
@@ -531,6 +540,15 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
+    },
+    {
+      "title": "Vontade Própria – Coletivo Casa Amarela",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-19",
+      "official_url": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/",
+      "verified": false,
+      "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
@@ -567,6 +585,15 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/natsumi-aoyagi-sanitary-fables/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/natsumi-aoyagi-sanitary-fables/"
+    },
+    {
+      "title": "Artes Decorativas? Entre a beleza e a função dos objetos",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-01-05",
+      "official_url": "https://gulbenkian.pt/agenda/artes-decorativas-entre-a-beleza-e-a-funcao-dos-objetos/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/artes-decorativas-entre-a-beleza-e-a-funcao-dos-objetos/"
     },
     {
       "title": "<p>O sÃ©culo de Gehry</p>",
@@ -621,6 +648,15 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
+    },
+    {
+      "title": "Terás visto o mar? Memórias do Tarrafal",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2027-01-24",
+      "official_url": "https://museuartecontemporanea.gov.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/",
+      "verified": false,
+      "discovered_from": "https://museuartecontemporanea.gov.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/"
     },
     {
       "title": "VASCO ARAÃJO",
