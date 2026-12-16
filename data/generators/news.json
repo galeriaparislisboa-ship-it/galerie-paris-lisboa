@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-13T09:39:56.999952+00:00",
+  "updated_at": "2026-12-16T03:30:29.739364+00:00",
   "news": [
-    {
-      "title": "Francisca Carvalho",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-13",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-13/"
-    },
-    {
-      "title": "Neïl Beloufa",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-13",
-      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-13/"
-    },
-    {
-      "title": "Ângela Ferreira",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-13",
-      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-13/"
-    },
     {
       "title": "Caminhos da Arte Portuguesa – António Areal e Álvaro Lapa: a subversão dos modelos",
       "city": "Lisboa",
       "venue": "Museu Nacional de Arte Contemporânea",
       "date": "2026-12-16",
       "url": "https://museuartecontemporanea.gov.pt/eventos/caminhos-da-arte-portuguesa-antonio-areal-e-alvaro-lapa-a-subversao-dos-modelos/"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-16/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-16/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-16/"
     },
     {
       "title": "Marisol",
@@ -42,6 +42,13 @@
       "venue": "CAM Gulbenkian",
       "date": "2026-12-18",
       "url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
+    },
+    {
+      "title": "Guided tour of the collection (ENG)",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-19",
+      "url": "https://museuartecontemporanea.gov.pt/eventos/guided-tour-of-the-collection-eng/"
     },
     {
       "title": "Vontade Própria – Coletivo Casa Amarela",
@@ -371,6 +378,20 @@
       "venue": "Gulbenkian",
       "date": "2027-11-20",
       "url": "https://gulbenkian.pt/agenda/kazuko-miyamoto/"
+    },
+    {
+      "title": "Agenda | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-03-15",
+      "url": "https://www.maat.pt/en/agenda"
+    },
+    {
+      "title": "2027 Exhibitions | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-04-11",
+      "url": "https://www.maat.pt/en/programme/2027-exhibitions"
     }
   ]
 }

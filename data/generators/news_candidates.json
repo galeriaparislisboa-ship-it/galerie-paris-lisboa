@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:39:12.873904+00:00",
+  "updated_at": "2026-12-16T03:29:24.169223+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -578,6 +578,33 @@
       "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/caminhos-da-arte-portuguesa-antonio-areal-e-alvaro-lapa-a-subversao-dos-modelos/"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-16/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-16/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-16",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-16/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
@@ -594,6 +621,15 @@
       "official_url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/",
       "verified": false,
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
+    },
+    {
+      "title": "Guided tour of the collection (ENG)",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2026-12-19",
+      "official_url": "https://museuartecontemporanea.gov.pt/eventos/guided-tour-of-the-collection-eng/",
+      "verified": false,
+      "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/guided-tour-of-the-collection-eng/"
     },
     {
       "title": "Vontade Própria – Coletivo Casa Amarela",
@@ -1238,10 +1274,37 @@
       "title": "Agenda | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
+      "date": "2028-03-15",
+      "official_url": "https://www.maat.pt/en/agenda",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/agenda"
+    },
+    {
+      "title": "Agenda | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
       "date": "2028-04-10",
       "official_url": "https://www.maat.pt/en/agenda",
       "verified": false,
       "discovered_from": "https://www.maat.pt/en/agenda?page=9"
+    },
+    {
+      "title": "2027 Exhibitions | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-04-11",
+      "official_url": "https://www.maat.pt/en/programme/2027-exhibitions",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/programme/2027-exhibitions"
+    },
+    {
+      "title": "Agenda | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-04-11",
+      "official_url": "https://www.maat.pt/en/agenda",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/agenda?page=4"
     }
   ]
 }
