@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:41:03.282342+00:00",
+  "updated_at": "2026-12-17T14:51:34.919593+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -767,6 +767,15 @@
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/poetry-in-the-gallery-with-alice-neto-de-sousa/"
     },
     {
+      "title": "Alternativa Zero",
+      "city": "Porto",
+      "venue": "Serralves",
+      "date": "2027-01-21",
+      "official_url": "https://www.serralves.pt/agenda-serralves/",
+      "verified": false,
+      "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
       "title": "Alice Neel",
       "city": "Porto",
       "venue": "Serralves",
@@ -810,6 +819,15 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "Antologias da Memória",
+      "city": "Lisboa",
+      "venue": "Museu Nacional de Arte Contemporânea",
+      "date": "2027-01-31",
+      "official_url": "https://museuartecontemporanea.gov.pt/exposicoes/antologias-da-memoria/",
+      "verified": false,
+      "discovered_from": "https://museuartecontemporanea.gov.pt/exposicoes/antologias-da-memoria/"
     },
     {
       "title": "HIDDEN SYMMETRIES IN GLASS WALLS",
