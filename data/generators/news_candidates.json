@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:51:34.919593+00:00",
+  "updated_at": "2026-12-18T14:41:01.842044+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -650,6 +650,15 @@
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-19",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-19/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
       "title": "Guided tour of the collection (ENG)",
       "city": "Lisboa",
       "venue": "Museu Nacional de Arte Contemporânea",
@@ -659,6 +668,24 @@
       "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/guided-tour-of-the-collection-eng/"
     },
     {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-19",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-19/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-19",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-19/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
       "title": "Vontade Própria – Coletivo Casa Amarela",
       "city": "Lisboa",
       "venue": "Museu Nacional de Arte Contemporânea",
@@ -666,6 +693,15 @@
       "official_url": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/",
       "verified": false,
       "discovered_from": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-19",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-19/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
@@ -956,6 +992,24 @@
       "discovered_from": "https://www.maat.pt/en/event/heart-chakra-meditation"
     },
     {
+      "title": "Life Is the Game | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "official_url": "https://www.maat.pt/en/event/life-game",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/event/life-game"
+    },
+    {
+      "title": "Pedro Cabrita Reis – “without sorrow of heart”* | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "official_url": "https://www.maat.pt/en/event/pedro-cabrita-reis-without-sorrow-heart",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/event/pedro-cabrita-reis-without-sorrow-heart"
+    },
+    {
       "title": "Tours to the exhibition VENUS – Valentino Garavani through the eyes of Joana Vasconcelos | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
@@ -1071,6 +1125,15 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "William Kentridge. Not Everywhere but Anywhere",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-04-09",
+      "official_url": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/william-kentridge-not-everywhere-but-anywhere/"
     },
     {
       "title": "William Kentridge. Not Everywhere but Anywhere",
