@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:41:49.140469+00:00",
+  "updated_at": "2026-12-19T13:52:17.905662+00:00",
   "news": [
-    {
-      "title": "The best of CAM",
-      "city": "Lisboa",
-      "venue": "CAM Gulbenkian",
-      "date": "2026-12-18",
-      "url": "https://gulbenkian.pt/cam/en/agenda/the-best-of-cam/"
-    },
     {
       "title": "Francisca Carvalho",
       "city": "Lisboa",
@@ -49,6 +42,34 @@
       "venue": "CCB",
       "date": "2026-12-19",
       "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-19/"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-20",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-20/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-20",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-20/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-20",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-20/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-20",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-20/"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
