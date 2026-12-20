@@ -1,62 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:52:17.905662+00:00",
+  "updated_at": "2026-12-20T14:05:36.302640+00:00",
   "news": [
-    {
-      "title": "Francisca Carvalho",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-19",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-19/"
-    },
-    {
-      "title": "Guided tour of the collection (ENG)",
-      "city": "Lisboa",
-      "venue": "Museu Nacional de Arte Contemporânea",
-      "date": "2026-12-19",
-      "url": "https://museuartecontemporanea.gov.pt/eventos/guided-tour-of-the-collection-eng/"
-    },
-    {
-      "title": "Marisol",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-19",
-      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-19/"
-    },
-    {
-      "title": "Neïl Beloufa",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-19",
-      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-19/"
-    },
-    {
-      "title": "Vontade Própria – Coletivo Casa Amarela",
-      "city": "Lisboa",
-      "venue": "Museu Nacional de Arte Contemporânea",
-      "date": "2026-12-19",
-      "url": "https://museuartecontemporanea.gov.pt/eventos/vontade-propria/"
-    },
-    {
-      "title": "Ângela Ferreira",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-19",
-      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-19/"
-    },
-    {
-      "title": "Francisca Carvalho",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-20",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-20/"
-    },
-    {
-      "title": "Marisol",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-20",
-      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-20/"
-    },
     {
       "title": "Neïl Beloufa",
       "city": "Lisboa",
@@ -70,6 +14,34 @@
       "venue": "CCB",
       "date": "2026-12-20",
       "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-20/"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-22",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-22/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-22",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-22/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-22",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-22/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-22",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-22/"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
