@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-21T17:42:43.348609+00:00",
+  "updated_at": "2026-12-22T15:35:15.783302+00:00",
   "news": [
     {
       "title": "Francisca Carvalho",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-22",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-22/"
+      "date": "2026-12-23",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-23/"
     },
     {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-22",
-      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-22/"
+      "date": "2026-12-23",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-23/"
     },
     {
       "title": "Neïl Beloufa",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-22",
-      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-22/"
+      "date": "2026-12-23",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-23/"
     },
     {
       "title": "Ângela Ferreira",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-22",
-      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-22/"
+      "date": "2026-12-23",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-23/"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
     },
     {
@@ -72,6 +72,13 @@
       "url": "https://museuartecontemporanea.gov.pt/exposicoes/teras-visto-o-mar-memorias-do-tarrafal/"
     },
     {
+      "title": "Espólio Helena Almeida",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-01-29",
+      "url": "https://gulbenkian.pt/agenda/espolio-helena-almeida/"
+    },
+    {
       "title": "Antologias da Memória",
       "city": "Lisboa",
       "venue": "Museu Nacional de Arte Contemporânea",
@@ -91,13 +98,6 @@
       "venue": "Gulbenkian",
       "date": "2027-02-01",
       "url": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/"
-    },
-    {
-      "title": "Espólio Helena Almeida",
-      "city": "Lisboa",
-      "venue": "Gulbenkian",
-      "date": "2027-02-02",
-      "url": "https://gulbenkian.pt/agenda/espolio-helena-almeida/"
     },
     {
       "title": "Mercado CCB",

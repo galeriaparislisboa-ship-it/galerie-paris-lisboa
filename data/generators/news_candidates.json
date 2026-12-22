@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:38:50.794353+00:00",
+  "updated_at": "2026-12-22T15:34:03.695549+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -776,6 +776,51 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-23",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-23/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-23",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-23/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-23",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-23/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-23",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-23/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
+      "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2026-12-29",
+      "official_url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
+    },
+    {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
@@ -909,6 +954,15 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "Espólio Helena Almeida",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-01-29",
+      "official_url": "https://gulbenkian.pt/agenda/espolio-helena-almeida/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/espolio-helena-almeida/"
     },
     {
       "title": "<p>MANOEL DE OLIVEIRA</p>",
