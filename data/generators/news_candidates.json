@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:34:03.695549+00:00",
+  "updated_at": "2026-12-23T15:31:08.942135+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -812,6 +812,42 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-24",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-24/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-24",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-24/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-24",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-24/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-24",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-24/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
@@ -1089,6 +1125,15 @@
       "official_url": "https://www.maat.pt/en/event/praga-museum-guided-tour-performance",
       "verified": false,
       "discovered_from": "https://www.maat.pt/en/event/praga-museum-guided-tour-performance"
+    },
+    {
+      "title": "Turn around. A look at the EDP Foundation Art Collection | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-15",
+      "official_url": "https://www.maat.pt/en/event/turn-around-look-edp-foundation-art-collection",
+      "verified": false,
+      "discovered_from": "https://www.maat.pt/en/event/turn-around-look-edp-foundation-art-collection"
     },
     {
       "title": "A Exposição de um Sonho",
