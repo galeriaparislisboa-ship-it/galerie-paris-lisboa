@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:31:08.942135+00:00",
+  "updated_at": "2026-12-24T15:24:14.772471+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -848,6 +848,42 @@
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-25",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-25/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-25",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-25/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-25",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-25/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-25",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-25/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
       "city": "Lisboa",
       "venue": "MAAT",
@@ -1035,6 +1071,15 @@
       "official_url": "https://www.serralves.pt/en/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/en/agenda-serralves/"
+    },
+    {
+      "title": "A Leiteira de Vermeer",
+      "city": "Lisboa",
+      "venue": "Gulbenkian",
+      "date": "2027-02-01",
+      "official_url": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/",
+      "verified": false,
+      "discovered_from": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/"
     },
     {
       "title": "Francis KÃ©rÃ©",
