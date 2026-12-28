@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:02:36.772871+00:00",
+  "updated_at": "2026-12-28T18:30:08.480587+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -963,6 +963,42 @@
       "official_url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme",
       "verified": false,
       "discovered_from": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-29/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-29/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-29/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-29/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",

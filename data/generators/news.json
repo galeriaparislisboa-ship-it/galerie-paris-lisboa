@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-27T15:07:51.397585+00:00",
+  "updated_at": "2026-12-28T18:30:59.348931+00:00",
   "news": [
+    {
+      "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2026-12-29",
+      "url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-29/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-29/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-29/"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-29",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-29/"
+    },
     {
       "title": "Natsumi Aoyagi. Sanitary Fables",
       "city": "Lisboa",
@@ -65,6 +100,13 @@
       "url": "https://gulbenkian.pt/agenda/a-leiteira-de-vermeer/"
     },
     {
+      "title": "Mercado CCB",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-02-07",
+      "url": "https://www.ccb.pt/evento/mercado-ccb/2027-02-07/"
+    },
+    {
       "title": "Painting Is Easy. Do It Yourself!",
       "city": "Lisboa",
       "venue": "CAM Gulbenkian",
@@ -79,11 +121,81 @@
       "url": "https://gulbenkian.pt/agenda/pintar-e-facil-faca-voce-mesmo/"
     },
     {
+      "title": "Conversations in Motion: with João Pinharanda and João Norton SJ | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-15",
+      "url": "https://www.maat.pt/en/event/conversations-motion-joao-pinharanda-and-joao-norton-sj"
+    },
+    {
+      "title": "Pedro Cabrita Reis – “without sorrow of heart”* | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-15",
+      "url": "https://www.maat.pt/en/event/pedro-cabrita-reis-without-sorrow-heart"
+    },
+    {
+      "title": "Praga in the museum: guided tour-performance | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-15",
+      "url": "https://www.maat.pt/en/event/praga-museum-guided-tour-performance"
+    },
+    {
+      "title": "Turn around. A look at the EDP Foundation Art Collection | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-15",
+      "url": "https://www.maat.pt/en/event/turn-around-look-edp-foundation-art-collection"
+    },
+    {
       "title": "A Exposição de um Sonho",
       "city": "Lisboa",
       "venue": "Gulbenkian",
       "date": "2027-02-22",
       "url": "https://gulbenkian.pt/agenda/exposicao-de-um-sonho/"
+    },
+    {
+      "title": "Fringe Embroidery Workshop | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/fringe-embroidery-workshop"
+    },
+    {
+      "title": "Heart Chakra Meditation | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/heart-chakra-meditation"
+    },
+    {
+      "title": "Life Is the Game | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/life-game"
+    },
+    {
+      "title": "Pedro Cabrita Reis – “without sorrow of heart”* | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/pedro-cabrita-reis-without-sorrow-heart"
+    },
+    {
+      "title": "Tours to the exhibition VENUS – Valentino Garavani through the eyes of Joana Vasconcelos | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/tours-exhibition-venus-valentino-garavani-through-eyes-joana-vasconcelos"
+    },
+    {
+      "title": "VENUS – Valentino Garavani through the eyes of Joana Vasconcelos | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-02-22",
+      "url": "https://www.maat.pt/en/event/venus-valentino-garavani-through-eyes-joana-vasconcelos"
     },
     {
       "title": "The Democracy Library",
@@ -154,6 +266,20 @@
       "venue": "CAM Gulbenkian",
       "date": "2027-05-08",
       "url": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/"
+    },
+    {
+      "title": "Agenda | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-05-26",
+      "url": "https://www.maat.pt/en/agenda"
+    },
+    {
+      "title": "MAAT Youth Collective 2026–2027 | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2027-05-26",
+      "url": "https://www.maat.pt/en/programme/maat-youth-collective-2026-2027"
     },
     {
       "title": "Scheherazade, the Never-ending Collection of CAM",
@@ -238,6 +364,20 @@
       "venue": "Gulbenkian",
       "date": "2027-11-20",
       "url": "https://gulbenkian.pt/agenda/kazuko-miyamoto/"
+    },
+    {
+      "title": "Agenda | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-03-15",
+      "url": "https://www.maat.pt/en/agenda"
+    },
+    {
+      "title": "2027 Exhibitions | MAAT",
+      "city": "Lisboa",
+      "venue": "MAAT",
+      "date": "2028-04-11",
+      "url": "https://www.maat.pt/en/programme/2027-exhibitions"
     }
   ]
 }
