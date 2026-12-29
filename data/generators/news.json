@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:30:59.348931+00:00",
+  "updated_at": "2026-12-29T16:14:29.475591+00:00",
   "news": [
     {
       "title": "Christmas Holidays 2026: Weekly Programme | MAAT",
@@ -9,32 +9,18 @@
       "url": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
     },
     {
-      "title": "Francisca Carvalho",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-29",
-      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-29/"
-    },
-    {
       "title": "Marisol",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-29",
-      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-29/"
-    },
-    {
-      "title": "Neïl Beloufa",
-      "city": "Lisboa",
-      "venue": "CCB",
-      "date": "2026-12-29",
-      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-29/"
+      "date": "2026-12-30",
+      "url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-30/"
     },
     {
       "title": "Ângela Ferreira",
       "city": "Lisboa",
       "venue": "CCB",
-      "date": "2026-12-29",
-      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-29/"
+      "date": "2026-12-30",
+      "url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-30/"
     },
     {
       "title": "Natsumi Aoyagi. Sanitary Fables",
@@ -266,6 +252,20 @@
       "venue": "CAM Gulbenkian",
       "date": "2027-05-08",
       "url": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/"
+    },
+    {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-05-09",
+      "url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-05-23",
+      "url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/"
     },
     {
       "title": "Agenda | MAAT",

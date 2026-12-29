@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:30:08.480587+00:00",
+  "updated_at": "2026-12-29T16:13:13.238751+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -1010,6 +1010,24 @@
       "discovered_from": "https://www.maat.pt/en/event/christmas-holidays-2026-weekly-programme"
     },
     {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-30",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-30/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-30",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-30/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
       "title": "<p>ESCULTURAS NO PARQUE</p>",
       "city": "Porto",
       "venue": "Serralves",
@@ -1505,6 +1523,15 @@
       "discovered_from": "https://gulbenkian.pt/cam/en/agenda/streets-lead-to-ruins/"
     },
     {
+      "title": "Neïl Beloufa",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-05-09",
+      "official_url": "https://www.ccb.pt/evento/exposicao-neil-beloufa/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-neil-beloufa/"
+    },
+    {
       "title": "Laura Palma: Where the Flowers Bloom",
       "city": "Porto",
       "venue": "Serralves",
@@ -1530,6 +1557,15 @@
       "official_url": "https://www.maat.pt/en/programme/maat-youth-collective-2026-2027",
       "verified": false,
       "discovered_from": "https://www.maat.pt/en/programme/maat-youth-collective-2026-2027"
+    },
+    {
+      "title": "Francisca Carvalho",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-05-23",
+      "official_url": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/"
     },
     {
       "title": "Agenda | MAAT",
