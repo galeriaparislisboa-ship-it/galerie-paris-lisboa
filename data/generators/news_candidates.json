@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:13:13.238751+00:00",
+  "updated_at": "2026-12-30T15:47:56.268671+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -1035,6 +1035,24 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-31",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-31/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2026-12-31",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-31/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
       "title": "<p>Jenny Holzer</p>",
