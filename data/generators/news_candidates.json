@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:00:31.618703+00:00",
+  "updated_at": "2027-01-01T16:21:44.252655+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -1069,6 +1069,24 @@
       "venue": "CCB",
       "date": "2027-01-01",
       "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2027-01-01/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-01-02",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2027-01-02/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-01-02",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2027-01-02/",
       "verified": false,
       "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
