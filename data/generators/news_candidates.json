@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:21:44.252655+00:00",
+  "updated_at": "2027-01-02T15:04:24.336895+00:00",
   "candidates": [
     {
       "title": "Cancioneiro de Elvas",
@@ -1098,6 +1098,24 @@
       "official_url": "https://www.serralves.pt/agenda-serralves/",
       "verified": false,
       "discovered_from": "https://www.serralves.pt/agenda-serralves/"
+    },
+    {
+      "title": "Marisol",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-01-03",
+      "official_url": "https://www.ccb.pt/evento/exposicao-marisol/2027-01-03/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-marisol"
+    },
+    {
+      "title": "Ângela Ferreira",
+      "city": "Lisboa",
+      "venue": "CCB",
+      "date": "2027-01-03",
+      "official_url": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2027-01-03/",
+      "verified": false,
+      "discovered_from": "https://www.ccb.pt/evento/exposicao-angela-ferreira"
     },
     {
       "title": "Natsumi Aoyagi. Sanitary Fables",
